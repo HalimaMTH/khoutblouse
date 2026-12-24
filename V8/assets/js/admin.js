@@ -6,11 +6,17 @@
   const KB = window.KB;
   const esc = KB.escapeHTML;
   const remote = window.KBStore.remote;
-  const credentials = remote ? null : { user: "admin", password: "Khout2026!" };
+  const loginForm = $("adminLoginForm");
+  const loginButton = loginForm.querySelector("[type=submit]");
   if (remote) {
     $("adminModeLabel").textContent = "Boutique en ligne";
     $("adminLoginNote").textContent = "Connexion sécurisée à la boutique.";
     $("adminStorageNotice").textContent = "Le service de stockage est indisponible. Réessaie.";
+  } else {
+    $("adminUser").closest("label").remove();
+    $("adminPassword").closest("label").remove();
+    loginForm.querySelector("h2").textContent = "Administration locale";
+    loginButton.textContent = "Ouvrir la démo";
   }
   let loggedIn = false,
     editing = null,
@@ -67,30 +73,27 @@
     } catch (_) { loggedIn = false; }
     showSession();
   }
-  $("adminLoginForm").addEventListener("submit", async (event) => {
+  loginForm.addEventListener("submit", async (event) => {
     event.preventDefault();
     if (busy) return;
     $("adminLoginError").textContent = "";
-    const btn = $("adminLoginForm").querySelector("[type=submit]");
-    busy = true; btn.disabled = true;
+    busy = true; loginButton.disabled = true;
     try {
       if (remote) {
         await window.KBStore.login(field("adminUser"),$("adminPassword").value);
         await KB.reloadCatalog();
         KB.ready = Promise.resolve(true);
       } else {
-        if (field("adminUser") !== credentials.user || $("adminPassword").value !== credentials.password)
-          throw Error("Identifiant ou mot de passe incorrect.");
         try { sessionStorage.setItem("kb_demo_admin","yes"); } catch (_) {}
       }
       loggedIn = true;
-      $("adminLoginForm").reset();
+      loginForm.reset();
       tab = "overview";
       showSession();
       $("adminStorageNotice").hidden = await KB.ready;
     } catch (error) {
       $("adminLoginError").textContent = error.message;
-    } finally { busy=false; btn.disabled=false; }
+    } finally { busy=false; loginButton.disabled=false; }
   });
   $("adminLogout").addEventListener("click", async () => {
     if (busy) return;

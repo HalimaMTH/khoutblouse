@@ -1,9 +1,13 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
 [build]
   command = "npm run build"
   publish = "dist"
 
 [build.environment]
   NODE_VERSION = "22"
+  # Generic login names can match UI labels and identifiers throughout the site.
+  SECRETS_SCAN_OMIT_KEYS = "ADMIN_USERNAME"
 
 [functions]
   directory = "netlify/functions"
