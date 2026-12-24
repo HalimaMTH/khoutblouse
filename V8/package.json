@@ -1,0 +1,8 @@
+{
+  "name": "khoutblouse",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "build": "node build.mjs", "test": "node --test server/shop.test.mjs" },
+  "engines": { "node": ">=22" },
+  "dependencies": { "@netlify/blobs": "11.1.15" }
+}

@@ -1,0 +1,1413 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>khout blouse — Blouses & Pyjamas de bloc</title>
+    <meta
+      name="description"
+      content="khout blouse — blouses, pyjamas de bloc et polaires. Livraison partout au Maroc, paiement à la livraison."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=DM+Sans:ital,opsz,wght@0,9..40,300..800;1,9..40,400..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+
+    <!-- ============================================================
+     STYLES · collection animée
+     ============================================================ -->
+    <link rel="stylesheet" href="assets/css/collection.css" />
+    <link rel="stylesheet" href="assets/css/admin.css" />
+  </head>
+  <body>
+    <!-- ===================== BACKGROUND LOGO ===================== -->
+    <div class="bg-logo" aria-hidden="true">
+      <svg class="logo-svg" viewBox="0 0 400 300"><use href="#lg" /></svg>
+    </div>
+
+    <!-- ===================== PRELOADER ===================== -->
+    <div class="preloader" id="preloader">
+      <div class="pre-inner">
+        <svg class="logo-svg pre-logo" viewBox="0 0 400 300">
+          <use href="#lg" />
+        </svg>
+        <div class="pre-brand" id="preBrand" aria-hidden="true"></div>
+      </div>
+    </div>
+
+    <!-- ===================== PAGE TRANSITION ===================== -->
+    <div class="page-transition" id="pageTransition" aria-hidden="true">
+      <svg class="logo-svg" viewBox="0 0 400 300"><use href="#lg" /></svg>
+    </div>
+
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- ============================================================
+     SVG SYMBOLS · logo + produits
+     ============================================================ -->
+    <svg
+      width="0"
+      height="0"
+      style="position: absolute; overflow: hidden"
+      aria-hidden="true"
+    >
+      <defs>
+        <!-- ---------- LOGO khout blouse ---------- -->
+        <symbol id="lg" viewBox="0 0 400 300">
+          <path
+            d="M150 52 C110 52 74 72 74 112 C74 158 129 152 188.6 206.3"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="12"
+            stroke-linecap="butt"
+          />
+          <path
+            d="M211.4 225.7 C232.7 243.9 263 232 297 232"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="12"
+            stroke-linecap="butt"
+          />
+          <path
+            d="M250 52 C290 52 326 72 326 112 C326 158 271 152 200 216 C178.7 234.2 136 232 102 232"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="12"
+            stroke-linecap="butt"
+          />
+          <ellipse
+            cx="152"
+            cy="52"
+            rx="23"
+            ry="15.5"
+            transform="rotate(36 152 52)"
+            fill="currentColor"
+          />
+          <ellipse
+            cx="248"
+            cy="52"
+            rx="23"
+            ry="15.5"
+            transform="rotate(-36 248 52)"
+            fill="currentColor"
+          />
+          <circle
+            cx="74"
+            cy="232"
+            r="28"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="8"
+          />
+          <circle cx="74" cy="232" r="19.5" fill="currentColor" />
+          <circle
+            cx="326"
+            cy="232"
+            r="28"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="8"
+          />
+          <circle cx="326" cy="232" r="19.5" fill="currentColor" />
+        </symbol>
+
+        <!-- ---------- PRODUIT · Pyjama de bloc (face) ---------- -->
+        <symbol id="pg-scrub" viewBox="0 0 400 300">
+          <path
+            d="M158 40 L180 40 L200 96 L220 40 L242 40 L330 94 L314 152 L268 128 L268 264 L132 264 L132 128 L86 152 L70 94 Z"
+            fill="currentColor"
+            stroke="currentColor"
+            stroke-width="5"
+            stroke-linejoin="round"
+          />
+          <path
+            d="M176 48 L200 104 L224 48"
+            fill="none"
+            stroke="var(--pg-cut,#fff)"
+            stroke-width="5"
+            stroke-linejoin="round"
+          />
+          <rect
+            x="226"
+            y="152"
+            width="42"
+            height="48"
+            rx="4"
+            fill="none"
+            stroke="var(--pg-cut,#fff)"
+            stroke-width="3"
+          />
+          <path
+            d="M226 164 L268 164"
+            fill="none"
+            stroke="var(--pg-cut,#fff)"
+            stroke-width="3"
+          />
+          <path
+            d="M318 102 L304 146"
+            fill="none"
+            stroke="var(--pg-cut,#fff)"
+            stroke-width="3.5"
+            stroke-linecap="round"
+          />
+          <path
+            d="M82 102 L96 146"
+            fill="none"
+            stroke="var(--pg-cut,#fff)"
+            stroke-width="3.5"
+            stroke-linecap="round"
+          />
+          <path
+            d="M134 250 L266 250"
+            fill="none"
+            stroke="var(--pg-cut,#fff)"
+            stroke-width="3.5"
+            stroke-linecap="round"
+          />
+        </symbol>
+
+        <!-- ---------- PRODUIT · Pyjama de bloc (dos) ---------- -->
+        <symbol id="pg-scrub-back" viewBox="0 0 400 300">
+          <path
+            d="M158 40 L174 40 Q200 64 226 40 L242 40 L330 94 L314 152 L268 128 L268 264 L132 264 L132 128 L86 152 L70 94 Z"
+            fill="currentColor"
+            stroke="currentColor"
+            stroke-width="5"
+            stroke-linejoin="round"
+          />
+          <path
+            d="M176 48 Q200 74 224 48"
+            fill="none"
+            stroke="var(--pg-cut,#fff)"
+            stroke-width="5"
+            stroke-linejoin="round"
+          />
+          <path
+            d="M200 66 L200 258"
+            fill="none"
+            stroke="var(--pg-cut,#fff)"
+            stroke-width="3"
+            stroke-linecap="round"
+          />
+          <path
+            d="M318 102 L304 146"
+            fill="none"
+            stroke="var(--pg-cut,#fff)"
+            stroke-width="3.5"
+            stroke-linecap="round"
+          />
+          <path
+            d="M82 102 L96 146"
+            fill="none"
+            stroke="var(--pg-cut,#fff)"
+            stroke-width="3.5"
+            stroke-linecap="round"
+          />
+          <path
+            d="M134 250 L266 250"
+            fill="none"
+            stroke="var(--pg-cut,#fff)"
+            stroke-width="3.5"
+            stroke-linecap="round"
+          />
+        </symbol>
+
+        <!-- ---------- PRODUIT · Blouse col V (face) ---------- -->
+        <symbol id="pg-blouse-v" viewBox="0 0 400 300">
+          <path
+            d="M158 46 L178 46 L200 100 L222 46 L242 46 C278 58 304 80 318 104 L306 200 L276 194 L252 116 L254 262 L146 262 L148 116 L124 194 L94 200 L82 104 C96 80 122 58 158 46 Z"
+            fill="currentColor"
+            stroke="currentColor"
+            stroke-width="5"
+            stroke-linejoin="round"
+          />
+          <path
+            d="M174 52 L200 108 L226 52"
+            fill="none"
+            stroke="var(--pg-cut,#fff)"
+            stroke-width="4.5"
+            stroke-linejoin="round"
+          />
+          <path
+            d="M200 108 L200 254"
+            fill="none"
+            stroke="var(--pg-cut,#fff)"
+            stroke-width="2.5"
+          />
+          <circle cx="200" cy="142" r="3.4" fill="var(--pg-cut,#fff)" />
+          <circle cx="200" cy="172" r="3.4" fill="var(--pg-cut,#fff)" />
+          <circle cx="200" cy="202" r="3.4" fill="var(--pg-cut,#fff)" />
+          <circle cx="200" cy="232" r="3.4" fill="var(--pg-cut,#fff)" />
+          <path
+            d="M310 186 L280 180"
+            fill="none"
+            stroke="var(--pg-cut,#fff)"
+            stroke-width="3.5"
+            stroke-linecap="round"
+          />
+          <path
+            d="M90 186 L120 180"
+            fill="none"
+            stroke="var(--pg-cut,#fff)"
+            stroke-width="3.5"
+            stroke-linecap="round"
+          />
+          <path
+            d="M150 250 L250 250"
+            fill="none"
+            stroke="var(--pg-cut,#fff)"
+            stroke-width="3.5"
+            stroke-linecap="round"
+          />
+          <path
+            d="M178 120 L176 246"
+            fill="none"
+            stroke="var(--pg-cut,#fff)"
+            stroke-width="2"
+            opacity=".5"
+          />
+          <path
+            d="M222 120 L224 246"
+            fill="none"
+            stroke="var(--pg-cut,#fff)"
+            stroke-width="2"
+            opacity=".5"
+          />
+        </symbol>
+
+        <!-- ---------- PRODUIT · Blouse col V (dos) ---------- -->
+        <symbol id="pg-blouse-v-back" viewBox="0 0 400 300">
+          <path
+            d="M158 46 L174 46 Q200 84 226 46 L242 46 C278 58 304 80 318 104 L306 200 L276 194 L252 116 L254 262 L146 262 L148 116 L124 194 L94 200 L82 104 C96 80 122 58 158 46 Z"
+            fill="currentColor"
+            stroke="currentColor"
+            stroke-width="5"
+            stroke-linejoin="round"
+          />
+          <path
+            d="M176 54 Q200 92 224 54"
+            fill="none"
+            stroke="var(--pg-cut,#fff)"
+            stroke-width="4.5"
+          />
+          <path
+            d="M200 84 L200 254"
+            fill="none"
+            stroke="var(--pg-cut,#fff)"
+            stroke-width="2.5"
+          />
+          <path
+            d="M310 186 L280 180"
+            fill="none"
+            stroke="var(--pg-cut,#fff)"
+            stroke-width="3.5"
+            stroke-linecap="round"
+          />
+          <path
+            d="M90 186 L120 180"
+            fill="none"
+            stroke="var(--pg-cut,#fff)"
+            stroke-width="3.5"
+            stroke-linecap="round"
+          />
+          <path
+            d="M150 250 L250 250"
+            fill="none"
+            stroke="var(--pg-cut,#fff)"
+            stroke-width="3.5"
+            stroke-linecap="round"
+          />
+        </symbol>
+
+        <!-- ---------- PRODUIT · Blouse col rond (face) ---------- -->
+        <symbol id="pg-blouse-r" viewBox="0 0 400 300">
+          <path
+            d="M158 46 L174 46 Q200 96 226 46 L242 46 C278 58 304 80 318 104 L306 200 L276 194 L252 116 L254 262 L146 262 L148 116 L124 194 L94 200 L82 104 C96 80 122 58 158 46 Z"
+            fill="currentColor"
+            stroke="currentColor"
+            stroke-width="5"
+            stroke-linejoin="round"
+          />
+          <path
+            d="M176 54 Q200 104 224 54"
+            fill="none"
+            stroke="var(--pg-cut,#fff)"
+            stroke-width="4.5"
+          />
+          <path
+            d="M200 100 L200 254"
+            fill="none"
+            stroke="var(--pg-cut,#fff)"
+            stroke-width="2.5"
+          />
+          <circle cx="200" cy="136" r="3.4" fill="var(--pg-cut,#fff)" />
+          <circle cx="200" cy="166" r="3.4" fill="var(--pg-cut,#fff)" />
+          <circle cx="200" cy="196" r="3.4" fill="var(--pg-cut,#fff)" />
+          <circle cx="200" cy="226" r="3.4" fill="var(--pg-cut,#fff)" />
+          <path
+            d="M310 186 L280 180"
+            fill="none"
+            stroke="var(--pg-cut,#fff)"
+            stroke-width="3.5"
+            stroke-linecap="round"
+          />
+          <path
+            d="M90 186 L120 180"
+            fill="none"
+            stroke="var(--pg-cut,#fff)"
+            stroke-width="3.5"
+            stroke-linecap="round"
+          />
+          <path
+            d="M150 250 L250 250"
+            fill="none"
+            stroke="var(--pg-cut,#fff)"
+            stroke-width="3.5"
+            stroke-linecap="round"
+          />
+          <path
+            d="M178 116 L176 246"
+            fill="none"
+            stroke="var(--pg-cut,#fff)"
+            stroke-width="2"
+            opacity=".5"
+          />
+          <path
+            d="M222 116 L224 246"
+            fill="none"
+            stroke="var(--pg-cut,#fff)"
+            stroke-width="2"
+            opacity=".5"
+          />
+        </symbol>
+
+        <!-- ---------- PRODUIT · Blouse col rond (dos) ---------- -->
+        <symbol id="pg-blouse-r-back" viewBox="0 0 400 300">
+          <path
+            d="M158 46 L174 46 Q200 84 226 46 L242 46 C278 58 304 80 318 104 L306 200 L276 194 L252 116 L254 262 L146 262 L148 116 L124 194 L94 200 L82 104 C96 80 122 58 158 46 Z"
+            fill="currentColor"
+            stroke="currentColor"
+            stroke-width="5"
+            stroke-linejoin="round"
+          />
+          <path
+            d="M176 54 Q200 92 224 54"
+            fill="none"
+            stroke="var(--pg-cut,#fff)"
+            stroke-width="4.5"
+          />
+          <path
+            d="M200 84 L200 254"
+            fill="none"
+            stroke="var(--pg-cut,#fff)"
+            stroke-width="2.5"
+          />
+          <path
+            d="M310 186 L280 180"
+            fill="none"
+            stroke="var(--pg-cut,#fff)"
+            stroke-width="3.5"
+            stroke-linecap="round"
+          />
+          <path
+            d="M90 186 L120 180"
+            fill="none"
+            stroke="var(--pg-cut,#fff)"
+            stroke-width="3.5"
+            stroke-linecap="round"
+          />
+          <path
+            d="M150 250 L250 250"
+            fill="none"
+            stroke="var(--pg-cut,#fff)"
+            stroke-width="3.5"
+            stroke-linecap="round"
+          />
+        </symbol>
+      </defs>
+    </svg>
+
+    <!-- ============================================================
+     HEADER
+     ============================================================ -->
+    <header class="site-header" id="siteHeader">
+      <div class="wrap header-inner">
+        <a class="brand" data-nav="home" href="#">
+          <svg class="logo-svg brand-logo" viewBox="0 0 400 300">
+            <use href="#lg" />
+          </svg>
+          <span class="brand-txt"><b>khout</b> <i>blouse</i></span>
+        </a>
+        <nav class="nav">
+          <a class="nav-link active" data-nav="home" href="#">Accueil</a>
+          <a class="nav-link" data-nav="collection" href="#">Collection</a>
+          <a class="nav-link" data-nav="about" href="#">À propos</a>
+        </nav>
+        <div class="header-actions">
+          <button class="cart-btn" data-nav="cart" aria-label="Panier">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M6 7h12l-1.2 12.2a1.5 1.5 0 0 1-1.5 1.3H8.7a1.5 1.5 0 0 1-1.5-1.3L6 7z"
+              />
+              <path d="M9 7a3 3 0 0 1 6 0" />
+            </svg>
+            <span class="cart-count" id="cartCount">0</span>
+          </button>
+          <a class="btn btn-gold" data-nav="collection" href="#">Commandi</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- ============================================================
+     PAGE · ACCUEIL
+     ============================================================ -->
+      <section class="page active" data-page="home">
+        <div class="hero">
+          <div class="hero-glow" id="heroGlow"></div>
+          <div class="wrap hero-inner">
+            <div class="hero-copy">
+              <span class="eyebrow" data-reveal
+                >Collection · Automne / Hiver</span
+              >
+              <h1 class="h1">
+                <span class="kin-line">Doux comme</span>
+                <span class="kin-line"><i>une nuit</i></span>
+                <span class="kin-line">blanche.</span>
+              </h1>
+              <p class="hero-lead" data-reveal>
+                Blouses, pyjamas de bloc et polaires — cousus au Maroc, livrés
+                chez toi en 48h. Paiement à la livraison.
+              </p>
+              <div class="hero-cta" data-reveal>
+                <button class="btn btn-navy" data-nav="collection">
+                  Découvrir la collection
+                </button>
+                <button class="btn btn-ghost" data-nav="about">
+                  Notre histoire
+                </button>
+              </div>
+              <div class="hero-meta" data-reveal>
+                <span><b data-count="2400" data-suffix="+">0</b> clientes</span>
+                <span><b>48h</b> livraison</span>
+                <span><b>98%</b> sans souci</span>
+              </div>
+            </div>
+            <div class="hero-art" data-reveal>
+              <div class="hero-card" data-tilt>
+                <span class="hero-art-logo"
+                  ><svg class="logo-svg" viewBox="0 0 400 300">
+                    <use href="#lg" /></svg
+                ></span>
+                <kb-hero-carousel class="hero-carousel" data-delay="4500" aria-label="Les modèles de la collection">
+                  <div id="heroSlides" class="hero-slides"></div>
+                  <div class="hero-slide-controls">
+                    <button type="button" class="hero-slide-arrow" data-hero-prev aria-label="Article précédent">←</button>
+                    <div class="hero-slide-dots" id="heroSlideDots"></div>
+                    <button type="button" class="hero-slide-arrow hero-auto" data-hero-auto aria-label="Mettre le défilement en pause"><span class="hero-auto-icon" aria-hidden="true"></span></button>
+                    <button type="button" class="hero-slide-arrow" data-hero-next aria-label="Article suivant">→</button>
+                  </div>
+                </kb-hero-carousel>
+              </div>
+              <span class="chip chip-1">100% coton doux</span>
+              <span class="chip chip-2">Paiement à la livraison</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- bande marquee -->
+        <div class="band" aria-hidden="true">
+          <div class="band-track">
+            <span class="band-item">Retour 7 jours</span
+            ><span class="band-star">✦</span>
+            <span class="band-item is-navy">Livraison gratuite</span
+            ><span class="band-star">✦</span>
+            <span class="band-item">Paiement à la livraison</span
+            ><span class="band-star">✦</span>
+            <span class="band-item is-navy">100% coton doux</span
+            ><span class="band-star">✦</span>
+            <span class="band-item">Retour 7 jours</span
+            ><span class="band-star">✦</span>
+            <span class="band-item is-navy">Livraison gratuite</span
+            ><span class="band-star">✦</span>
+            <span class="band-item">Paiement à la livraison</span
+            ><span class="band-star">✦</span>
+            <span class="band-item is-navy">100% coton doux</span
+            ><span class="band-star">✦</span>
+          </div>
+        </div>
+
+        <!-- produits -->
+        <section class="section" id="boutique">
+          <div class="wrap">
+            <div class="sec-head">
+              <div>
+                <span class="eyebrow" data-reveal>La boutique</span>
+                <h2 class="h2" data-reveal>
+                  Des pièces, <i>infiniment</i> douces.
+                </h2>
+              </div>
+              <p class="sec-lead" data-reveal>
+                Blouses et ensembles médicaux : découvre les modèles classiques
+                et les nouvelles coupes de la collection.
+              </p>
+            </div>
+            <div class="prod-grid stagger" id="homeGrid"></div>
+          </div>
+        </section>
+
+        <!-- avant / après : mêmes modèles avec et sans blouse -->
+        <section class="section look-section" id="avant-apres">
+          <div class="wrap">
+            <div class="sec-head">
+              <div>
+                <span class="eyebrow" data-reveal
+                  >Le détail qui change tout</span
+                >
+                <h2 class="h2" data-reveal>
+                  Avant. Après. <i>À toi de voir.</i>
+                </h2>
+              </div>
+              <p class="sec-lead" data-reveal>
+                Fais glisser le curseur pour découvrir la blouse portée sur une
+                tenue quotidienne.
+              </p>
+            </div>
+            <div class="look-grid" id="lookGrid"></div>
+          </div>
+        </section>
+
+        <!-- avantages -->
+        <section class="section" style="padding-top: 0">
+          <div class="wrap">
+            <div class="feat-grid stagger">
+              <div class="feat">
+                <div class="feat-ico">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M12 3c4 3 6 6 6 9a6 6 0 0 1-12 0c0-3 2-6 6-9z" />
+                  </svg>
+                </div>
+                <h3>Coton doux</h3>
+                <p>
+                  Des matières choisies, lavables, qui gardent leur tenue après
+                  chaque lavage.
+                </p>
+              </div>
+              <div class="feat">
+                <div class="feat-ico">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M3 7h11v9H3z" />
+                    <path d="M14 10h4l3 3v3h-7z" />
+                    <circle cx="7" cy="18" r="2" />
+                    <circle cx="17" cy="18" r="2" />
+                  </svg>
+                </div>
+                <h3>Livraison 48h</h3>
+                <p>
+                  Partout au Maroc, 7 jours sur 7. On t'appelle avant de passer
+                  chez toi.
+                </p>
+              </div>
+              <div class="feat">
+                <div class="feat-ico">
+                  <svg viewBox="0 0 24 24">
+                    <rect x="2.5" y="6" width="19" height="12" rx="2" />
+                    <circle cx="12" cy="12" r="2.5" />
+                  </svg>
+                </div>
+                <h3>Paiement à la livraison</h3>
+                <p>
+                  Tu payes cash au livreur, quand tu as le colis entre les
+                  mains. Zéro risque.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- stats -->
+        <section class="section" style="padding-top: 0">
+          <div class="wrap">
+            <div class="stats">
+              <div class="stat">
+                <b data-count="2400" data-suffix="+">0</b
+                ><span>clientes satisfaites</span>
+              </div>
+              <div class="stat"><b>48h</b><span>de livraison</span></div>
+              <div class="stat"><b>98%</b><span>sans souci</span></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- à propos teaser -->
+        <section class="section" style="padding-top: 0">
+          <div class="wrap about-t">
+            <div class="about-t-art" data-reveal>
+              <svg class="logo-svg about-t-bg" viewBox="0 0 400 300">
+                <use href="#lg" />
+              </svg>
+              <svg class="logo-svg" viewBox="0 0 400 300">
+                <use href="#lg" />
+              </svg>
+            </div>
+            <div>
+              <span class="eyebrow" data-reveal>Notre histoire</span>
+              <h2 class="h2" data-reveal>
+                Née d'une <i>aiguille</i>, d'une idée simple.
+              </h2>
+              <p data-reveal>
+                khout blouse c'est une petite maison marocaine : on dessine, on
+                coud, on envoie. Pas d'intermédiaire, pas de mauvaise surprise —
+                juste des pièces confortables qu'on aime porter.
+              </p>
+              <button class="btn btn-ghost" data-nav="about" data-reveal>
+                Lire la suite →
+              </button>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <!-- ============================================================
+     PAGE · COLLECTION  (SWATCH colour-stage)
+     ============================================================ -->
+      <section class="page" data-page="collection">
+        <sw-colour-stage id="sws-kb" class="sws" data-auto="6000">
+          <div class="sws-brand-backdrop" aria-hidden="true">
+            <svg class="logo-svg" viewBox="0 0 400 300"><use href="#lg" /></svg>
+          </div>
+          <div class="wrap sws-inner">
+            <header class="sws-head">
+              <div class="sws-heading-copy">
+                <span class="eyebrow">Neuf modèles · la collection</span>
+                <h1 class="sws-title">La collection <i>nuit</i></h1>
+                <p class="sws-intro">
+                  Découvre chaque coupe et fais tourner la pièce pour voir le
+                  devant et le dos.
+                </p>
+              </div>
+              <div class="sws-controls">
+                <div
+                  class="sws-picker"
+                  role="tablist"
+                  aria-label="Modèles de la collection"
+                ></div>
+                <div class="sws-nav">
+                  <span class="sws-count">01 / 09</span>
+                  <button
+                    class="sws-arrow sws-auto"
+                    type="button"
+                    aria-label="Mettre le défilement automatique en pause"
+                    title="Mettre en pause"
+                  >
+                    <span class="sws-auto-icon" aria-hidden="true"></span>
+                  </button>
+                  <button
+                    class="sws-arrow sws-prev"
+                    type="button"
+                    aria-label="Modèle précédent"
+                  >
+                    ←
+                  </button>
+                  <button
+                    class="sws-arrow sws-next"
+                    type="button"
+                    aria-label="Modèle suivant"
+                  >
+                    →
+                  </button>
+                </div>
+              </div>
+            </header>
+            <p class="sws-empty" hidden>
+              La collection sera bientôt disponible.
+            </p>
+            <div class="sws-layout">
+              <div class="sws-stage"></div>
+              <div class="sws-panels" aria-live="polite"></div>
+            </div>
+            <div class="sws-toast" role="status"></div>
+          </div>
+        </sw-colour-stage>
+
+        <!-- grille produits -->
+        <section class="section" style="padding-top: 70px">
+          <div class="wrap">
+            <div class="sec-head">
+              <div>
+                <span class="eyebrow" data-reveal>Toute la collection</span>
+                <h2 class="h2" data-reveal>Choisis ta <i>pièce</i>.</h2>
+              </div>
+              <p class="sec-lead" id="catalogueSummary" data-reveal>
+                9 modèles · tailles selon les articles.
+              </p>
+            </div>
+            <div class="prod-grid stagger" id="collectionGrid"></div>
+          </div>
+        </section>
+      </section>
+
+      <!-- ============================================================
+     PAGE · PRODUIT
+     ============================================================ -->
+      <section class="page" data-page="product">
+        <div class="wrap pdp">
+          <button class="back-link" data-nav="collection">
+            ← Retour à la collection
+          </button>
+          <div class="pdp-grid">
+            <div class="pdp-media m-pyjama" id="pdpMedia"></div>
+            <div class="pdp-info">
+              <span class="eyebrow" id="pdpTag"></span>
+              <h1 class="h2" id="pdpName"></h1>
+              <p class="pdp-sub" id="pdpSub"></p>
+              <p class="pdp-desc" id="pdpDesc"></p>
+              <div class="pdp-price" id="pdpPrice"></div>
+              <div class="pdp-sizes" id="pdpSizes"></div>
+              <div class="pdp-buy">
+                <div class="stepper">
+                  <button type="button" id="pdpMinus">−</button>
+                  <span id="pdpQty">1</span>
+                  <button type="button" id="pdpPlus">+</button>
+                </div>
+                <button class="btn btn-navy" id="pdpAdd">
+                  Ajouter au panier
+                </button>
+              </div>
+              <ul class="pdp-perks">
+                <li>Livraison gratuite partout au Maroc</li>
+                <li>Paiement à la livraison (cash)</li>
+                <li>Retour gratuit sous 7 jours</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+     PAGE · PANIER
+     ============================================================ -->
+      <section class="page" data-page="cart">
+        <div class="wrap cart-wrap">
+          <span class="eyebrow">Ton panier</span>
+          <h1 class="h2" style="margin-bottom: 34px">Presque <i>prête</i>.</h1>
+
+          <div id="cartEmpty" class="cart-empty" hidden>
+            <svg class="logo-svg" viewBox="0 0 400 300"><use href="#lg" /></svg>
+            <h3>Ton panier est vide</h3>
+            <p>Viens voir la collection, il y a sûrement une pièce pour toi.</p>
+            <button class="btn btn-navy" data-nav="collection">
+              Voir la collection
+            </button>
+          </div>
+
+          <div class="cart-layout" id="cartLayout">
+            <div class="cart-items" id="cartItems"></div>
+            <aside class="cart-summary">
+              <h3>Récapitulatif</h3>
+              <div class="sum-row">
+                <span>Sous-total</span><span id="cartSub">0 DH</span>
+              </div>
+              <div class="sum-row">
+                <span>Livraison</span><span>Gratuite</span>
+              </div>
+              <div class="sum-row total">
+                <span>Total</span><span id="cartTotal">0 DH</span>
+              </div>
+              <button class="btn btn-gold" data-nav="checkout">
+                Passer la commande
+              </button>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+     PAGE · CHECKOUT
+     ============================================================ -->
+      <section class="page" data-page="checkout">
+        <div class="wrap co-wrap">
+          <div class="co-grid" id="coLayout">
+            <form class="co-form" id="coForm" novalidate>
+              <span class="eyebrow">Commande</span>
+              <h2 class="h2">Informations de <i>livraison</i></h2>
+              <p class="admin-muted">
+                Renseigne tes coordonnées. Notre équipe recevra ta demande et
+                te contactera sur WhatsApp pour confirmer la commande.
+              </p>
+
+              <div class="field">
+                <label for="coName">Nom complet</label>
+                <input
+                  id="coName"
+                  name="name"
+                  type="text"
+                  maxlength="100"
+                  placeholder="Ex. Salma Bennani"
+                  autocomplete="name"
+                />
+              </div>
+              <div class="field">
+                <label for="coPhone">Téléphone</label>
+                <input
+                  id="coPhone"
+                  name="phone"
+                  type="tel"
+                  placeholder="06 12 34 56 78"
+                  inputmode="tel"
+                />
+              </div>
+              <div class="field-row">
+                <div class="field">
+                  <label for="coCity">Ville</label>
+                  <select id="coCity" name="city">
+                    <option value="">Choisis ta ville</option>
+                    <option>Casablanca</option>
+                    <option>Rabat</option>
+                    <option>Marrakech</option>
+                    <option>Fès</option>
+                    <option>Tanger</option>
+                    <option>Agadir</option>
+                    <option>Meknès</option>
+                    <option>Oujda</option>
+                    <option>Kénitra</option>
+                    <option>Tétouan</option>
+                    <option>Salé</option>
+                    <option>Mohammedia</option>
+                    <option>El Jadida</option>
+                    <option>Béni Mellal</option>
+                    <option>Nador</option>
+                    <option>Khouribga</option>
+                    <option>Settat</option>
+                    <option>Berrechid</option>
+                    <option>Essaouira</option>
+                    <option>Laâyoune</option>
+                    <option>Dakhla</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="coAddress">Adresse</label>
+                  <input
+                    id="coAddress"
+                    name="address"
+                    type="text"
+                    maxlength="250"
+                  placeholder="Rue, n°, quartier"
+                  />
+                </div>
+              </div>
+              <div class="field">
+                <label for="coNote">Note (optionnel)</label>
+                <textarea
+                  id="coNote"
+                  name="note"
+                  rows="2"
+                  maxlength="350"
+                  placeholder="Heure de livraison préférée, repère…"
+                ></textarea>
+              </div>
+              <div hidden aria-hidden="true"><label for="coWebsite">Site web</label><input id="coWebsite" name="website" tabindex="-1" autocomplete="off" /></div>
+              <p class="co-err" id="coErr" role="alert"></p>
+              <button class="btn btn-navy co-submit" type="submit">
+                Confirmer la commande
+              </button>
+            </form>
+
+            <aside class="co-summary">
+              <h3>Ta commande</h3>
+              <div id="coItems"></div>
+              <div class="co-total">
+                <span>Total</span><b id="coTotal">0 DH</b>
+              </div>
+              <div class="co-cod">
+                <b>Paiement à la livraison</b>
+                <span
+                  >Tu payes cash quand le livreur arrive. Rien à payer
+                  maintenant.</span
+                >
+              </div>
+            </aside>
+          </div>
+
+          <div class="co-success" id="checkoutSuccess" hidden>
+            <svg class="logo-svg" viewBox="0 0 400 300"><use href="#lg" /></svg>
+            <h2>Chokran ! <i>Demande enregistrée.</i></h2>
+            <p>
+              Notre équipe te contactera sur WhatsApp pour confirmer les articles,
+              le montant et la livraison. Tu n’as rien d’autre à faire.
+            </p>
+            <div class="co-ref" id="coRef">KB-XXXXX</div>
+            <div class="co-actions">
+              <button type="button" class="btn btn-navy" data-nav="home">Retour à l'accueil</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+     PAGE · À PROPOS
+     ============================================================ -->
+      <section class="page" data-page="about">
+        <div class="wrap about-hero">
+          <svg class="logo-svg" viewBox="0 0 400 300"><use href="#lg" /></svg>
+          <span class="eyebrow">Notre histoire</span>
+          <h1 class="h2">khout <i>blouse</i></h1>
+        </div>
+        <div class="wrap about-body">
+          <p>
+            khout blouse est née d'une idée simple : offrir des pièces
+            confortables, bien cousues, à un prix juste — sans passer par cinq
+            intermédiaires.
+          </p>
+          <p>
+            On commence avec trois modèles : le pyjama de bloc, la blouse col V
+            et la blouse col rond. On les coud en petites séries, on les vérifie
+            une par une, puis on te les envoie.
+          </p>
+          <p>
+            Pas de boutique physique, pas de stock qui dort. Juste toi, nous, et
+            le colis qui arrive chez toi.
+          </p>
+
+          <div class="about-vals">
+            <div class="feat">
+              <div class="feat-ico">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 3c4 3 6 6 6 9a6 6 0 0 1-12 0c0-3 2-6 6-9z" />
+                </svg>
+              </div>
+              <h3>Matière d'abord</h3>
+              <p>
+                Du coton doux, lavable, qui ne grattte pas la peau et qui tient
+                dans le temps.
+              </p>
+            </div>
+            <div class="feat">
+              <div class="feat-ico">
+                <svg viewBox="0 0 24 24">
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M12 7v5l3 2" />
+                </svg>
+              </div>
+              <h3>Réponse rapide</h3>
+              <p>
+                On répond sur WhatsApp en moins d'une heure, du matin au soir.
+              </p>
+            </div>
+            <div class="feat">
+              <div class="feat-ico">
+                <svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6" /></svg>
+              </div>
+              <h3>Zéro risque</h3>
+              <p>
+                Tu payes à la livraison. Si la taille ne va pas, on échange sans
+                discuter.
+              </p>
+            </div>
+          </div>
+
+          <div style="text-align: center; margin-top: 52px">
+            <button class="btn btn-gold" data-nav="collection">
+              Voir la collection
+            </button>
+          </div>
+        </div>
+      </section>
+      <!-- ===================== PAGE · ADMINISTRATION ===================== -->
+      <section class="page" data-page="admin">
+        <div class="wrap admin-wrap">
+          <div id="adminLogin" class="admin-login">
+            <div class="admin-login-brand">
+              <svg class="logo-svg" viewBox="0 0 400 300" aria-hidden="true">
+                <use href="#lg" />
+              </svg>
+              <h1>khout <i>blouse</i></h1>
+              <p>Administration</p>
+            </div>
+            <form id="adminLoginForm" class="admin-login-form">
+              <h2>Connexion</h2>
+              <p class="admin-muted">Accède à ton espace de gestion.</p>
+              <label
+                >Identifiant<input
+                  id="adminUser"
+                  autocomplete="username"
+                  required
+              /></label>
+              <label
+                >Mot de passe<input
+                  id="adminPassword"
+                  type="password"
+                  autocomplete="current-password"
+                  required
+              /></label>
+              <p id="adminLoginError" class="admin-error" role="alert"></p>
+              <button class="admin-primary" type="submit">Se connecter</button>
+              <p class="admin-muted admin-small" id="adminLoginNote">
+                Accès local : la protection de cet espace repose uniquement sur le navigateur. Les modifications ne sont pas partagées entre les visiteurs.
+              </p>
+              <button type="button" class="admin-text-btn" data-nav="home">
+                ← Retour à la boutique
+              </button>
+            </form>
+          </div>
+
+          <div id="adminDashboard" class="admin-layout" hidden>
+            <aside class="admin-sidebar">
+              <div class="admin-side-brand">
+                <svg class="logo-svg" viewBox="0 0 400 300" aria-hidden="true">
+                  <use href="#lg" /></svg
+                ><span>khout <i>blouse</i><small>Administration</small></span>
+              </div>
+              <nav aria-label="Navigation administration">
+                <button
+                  type="button"
+                  class="admin-nav is-active"
+                  data-admin-tab="overview"
+                >
+                  <span aria-hidden="true">▥</span> Vue d'ensemble
+                </button>
+                <button
+                  type="button"
+                  class="admin-nav"
+                  data-admin-tab="products"
+                >
+                  <span aria-hidden="true">▤</span> Articles
+                </button>
+                <button type="button" class="admin-nav" data-admin-tab="orders"><span aria-hidden="true">▧</span> Commandes</button>
+                <button type="button" class="admin-nav" data-admin-new>
+                  <span aria-hidden="true">＋</span> Nouvel article
+                </button>
+              </nav>
+              <div class="admin-side-bottom">
+                <button type="button" class="admin-nav" data-nav="home">
+                  ↗ Voir la boutique
+                </button>
+                <button type="button" class="admin-nav" id="adminLogout">
+                  Se déconnecter
+                </button>
+              </div>
+            </aside>
+            <div class="admin-main">
+              <header class="admin-topbar">
+                <div>
+                  <span class="eyebrow">Espace administrateur</span>
+                  <h1 id="adminTitle">Vue d'ensemble</h1>
+                </div>
+                <span class="admin-local"><span></span> <span id="adminModeLabel">Mode local</span></span>
+              </header>
+              <p
+                id="adminStorageNotice"
+                class="admin-error"
+                role="alert"
+                hidden
+              >
+                Le stockage du navigateur est indisponible. Les modifications ne
+                seront pas enregistrées.
+              </p>
+              <p id="adminStatus" class="admin-status" role="status" hidden></p>
+              <section id="adminOverview" data-admin-view="overview">
+                <div class="admin-kpis">
+                  <div class="admin-card admin-kpi">
+                    <span>Articles</span><b id="statProducts">0</b
+                    ><small>Catalogue total</small>
+                  </div>
+                  <div class="admin-card admin-kpi">
+                    <span>En ligne</span><b id="statPublished">0</b
+                    ><small id="statDrafts">0 brouillon</small>
+                  </div>
+                  <div class="admin-card admin-kpi">
+                    <span>Demandes reçues</span><b id="statOrders">0</b
+                    ><small>Enregistrées</small>
+                  </div>
+                  <div class="admin-card admin-kpi">
+                    <span>Montant des demandes</span><b id="statRevenue">0 DH</b
+                    ><small>Non encaissé</small>
+                  </div>
+                </div>
+                <div class="admin-charts">
+                  <section class="admin-card">
+                    <h2>Répartition du catalogue</h2>
+                    <p class="admin-muted">Articles publiés par catégorie</p>
+                    <div id="categoryChart" class="admin-category-chart"></div>
+                  </section>
+                  <section class="admin-card">
+                    <h2>Demandes WhatsApp</h2>
+                    <p class="admin-muted">
+                      Demandes enregistrées · 7 derniers jours
+                    </p>
+                    <div id="ordersChart" class="admin-order-chart"></div>
+                  </section>
+                </div>
+                <section class="admin-card admin-recent">
+                  <div class="admin-card-head">
+                    <h2>Derniers articles</h2>
+                    <button class="admin-text-btn" data-admin-tab="products">
+                      Tous les articles →
+                    </button>
+                  </div>
+                  <div id="adminRecent"></div>
+                </section>
+              </section>
+              <section data-admin-view="orders" hidden>
+                <section class="admin-card">
+                  <div class="admin-card-head"><h2>Demandes de commande</h2><button type="button" class="admin-text-btn" id="adminRefreshOrders">Actualiser</button></div>
+                  <div id="adminOrderList" class="admin-orders"></div>
+                </section>
+              </section>
+              <section id="adminProducts" data-admin-view="products" hidden>
+                <section class="admin-card">
+                  <div class="admin-card-head">
+                    <h2>Catalogue <span id="adminProductCount"></span></h2>
+                    <button class="admin-primary" type="button" data-admin-new>
+                      ＋ Nouvel article
+                    </button>
+                  </div>
+                  <div class="admin-filters">
+                    <input
+                      id="adminSearch"
+                      type="search"
+                      placeholder="Rechercher un article…"
+                      aria-label="Rechercher un article"
+                    /><select
+                      id="adminFilter"
+                      aria-label="Filtrer les articles"
+                    >
+                      <option value="all">Tous les statuts</option>
+                      <option value="published">Publiés</option>
+                      <option value="draft">Brouillons</option>
+                    </select>
+                  </div>
+                  <div class="admin-table-scroll">
+                    <table class="admin-table">
+                      <thead>
+                        <tr>
+                          <th>Article</th>
+                          <th>Prix</th>
+                          <th>Tailles</th>
+                          <th>Statut</th>
+                          <th>Actions</th>
+                        </tr>
+                      </thead>
+                      <tbody id="adminRows"></tbody>
+                    </table>
+                  </div>
+                </section>
+              </section>
+              <section data-admin-view="editor" id="adminEditor" hidden>
+                <form id="adminProductForm">
+                  <div class="admin-editor">
+                    <section class="admin-card">
+                      <h2>Informations de l'article</h2>
+                      <label
+                        >Nom de l'article<input
+                          id="articleName"
+                          required
+                          maxlength="100"
+                          placeholder="Ex. Ensemble médical unisexe"
+                      /></label>
+                      <div class="admin-fields">
+                        <label
+                          >Catégorie<select id="articleCategory">
+                            <option>Blouse</option>
+                            <option>Ensemble médical</option>
+                            <option>Pyjama de bloc</option>
+                          </select></label
+                        ><label
+                          >Pour<select id="articleAudience">
+                            <option>Mixte</option>
+                            <option>Femme</option>
+                            <option>Homme</option>
+                          </select></label
+                        >
+                      </div>
+                      <div class="admin-fields">
+                        <label
+                          >Prix (DH)<input
+                            id="articlePrice"
+                            type="number"
+                            min="0.01"
+                            max="100000"
+                            step="0.01"
+                            required
+                            placeholder="199" /></label
+                        ><label
+                          >Ancien prix (facultatif)<input
+                            id="articleOld"
+                            type="number"
+                            min="0.01"
+                            max="100000"
+                            step="0.01"
+                            placeholder="249"
+                        /></label>
+                      </div>
+                      <label
+                        >Petite description<input
+                          id="articleSub"
+                          maxlength="140"
+                          placeholder="Col V · 2 pièces · bleu marine"
+                      /></label>
+                      <label
+                        >Description détaillée<textarea
+                          id="articleDesc"
+                          rows="4"
+                          required
+                          maxlength="800"
+                          placeholder="Coupe, tissu et détails du modèle…"
+                        ></textarea>
+                      </label>
+                      <fieldset class="admin-sizes">
+                        <legend>Tailles disponibles</legend>
+                        <div id="adminSizes"></div>
+                      </fieldset>
+                      <label
+                        >Étiquette<select id="articleTag">
+                          <option>Nouveau</option>
+                          <option>Essentiel</option>
+                          <option>Signature</option>
+                          <option>Best-seller</option>
+                        </select></label
+                      >
+                    </section>
+                    <section class="admin-card admin-media-editor">
+                      <h2>Photos et présentation</h2>
+                      <p class="admin-muted">
+                        PNG transparent conseillé pour l'effet flottant. Les
+                        deux photos doivent montrer la même pièce.
+                      </p>
+                      <div class="admin-upload-grid">
+                        <label class="admin-upload"
+                          >Devant<span
+                            class="admin-upload-preview"
+                            id="frontPreview"
+                            >Ajouter une photo</span
+                          ><input
+                            type="file"
+                            id="articleFront"
+                            accept="image/png,image/jpeg,image/webp"
+                          /><small>PNG, JPG, WebP · 3 Mo max.</small></label
+                        >
+                        <label class="admin-upload"
+                          >Dos<span
+                            class="admin-upload-preview"
+                            id="backPreview"
+                            >Ajouter une photo</span
+                          ><input
+                            type="file"
+                            id="articleBack"
+                            accept="image/png,image/jpeg,image/webp"
+                          /><small>PNG, JPG, WebP · 3 Mo max.</small></label
+                        >
+                      </div>
+                      <fieldset class="admin-theme">
+                        <legend>Fond de présentation</legend>
+                        <div id="adminThemes"></div>
+                      </fieldset>
+                      <label
+                        >Publication<select id="articlePublished">
+                          <option value="yes">
+                            Publié — visible sur la boutique
+                          </option>
+                          <option value="no">Brouillon — masqué</option>
+                        </select></label
+                      >
+                      <p class="admin-muted admin-small">
+                        Après enregistrement, les articles publiés apparaissent
+                        sur l'accueil et dans la collection de ce navigateur.
+                      </p>
+                    </section>
+                  </div>
+                  <div class="admin-savebar">
+                    <p id="adminFormError" role="alert" class="admin-error"></p>
+                    <button
+                      type="button"
+                      class="admin-secondary"
+                      id="adminCancel"
+                    >
+                      Annuler</button
+                    ><button class="admin-primary" type="submit" id="adminSave">
+                      Enregistrer l'article
+                    </button>
+                  </div>
+                </form>
+              </section>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============================================================
+     FOOTER
+     ============================================================ -->
+    <footer class="footer">
+      <div class="footer-bg" aria-hidden="true">
+        <svg class="logo-svg" viewBox="0 0 400 300"><use href="#lg" /></svg>
+      </div>
+      <div class="wrap footer-inner">
+        <div>
+          <div class="footer-brand">
+            <svg class="logo-svg" viewBox="0 0 400 300"><use href="#lg" /></svg>
+            <span><b>khout</b> <i>blouse</i></span>
+          </div>
+          <p id="footerDescription" style="margin-top: 14px">
+            Blouses, pyjamas de bloc et polaires — cousus au Maroc, livrés chez toi.
+          </p>
+        </div>
+        <div>
+          <h4>Boutique</h4>
+          <a data-nav="collection">Collection</a>
+          <a data-nav="cart">Panier</a>
+          <a data-nav="about">À propos</a>
+          <a href="#admin" data-nav="admin">Espace admin</a>
+        </div>
+        <div>
+          <h4>Aide</h4>
+          <a id="footerWhatsapp" href="https://wa.me/212717474370" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <a id="footerEmail" href="mailto:hello@khoutblouse.ma">hello@khoutblouse.ma</a>
+          <a id="footerReturns">Retour 7 jours</a>
+        </div>
+        <div>
+          <h4>Livraison</h4>
+          <a id="footerDeliveryArea">Partout au Maroc</a>
+          <a id="footerDeliveryTime">24h – 48h</a>
+          <a id="footerPayment">Paiement à la livraison</a>
+        </div>
+      </div>
+      <div class="wrap footer-bottom">
+        <span
+          >© <span id="copyrightYear">2026</span> khout blouse — tous droits
+          réservés. · GitHub :
+          <a
+            class="footer-github"
+            href="https://github.com/iielwafi"
+            target="_blank"
+            rel="noopener noreferrer"
+            >iielwafi</a
+          ></span
+        >
+        <span id="footerCity">Fait avec ♥ à Marrakech</span>
+      </div>
+    </footer>
+
+    <div id="toast"></div>
+
+    <!-- ============================================================
+     SCRIPT · application
+     ============================================================ -->
+    <script src="assets/js/config.js" defer></script>
+    <script src="assets/js/catalogue.js" defer></script>
+    <script src="assets/js/storage.js" defer></script>
+    <script src="assets/js/comparison.js" defer></script>
+    <script src="assets/js/app.js" defer></script>
+
+    <!-- ============================================================
+     SCRIPT · collection animée
+     ============================================================ -->
+    <script src="assets/js/collection.js" defer></script>
+    <script src="assets/js/hero.js" defer></script>
+    <script src="assets/js/admin.js" defer></script>
+  </body>
+</html>
