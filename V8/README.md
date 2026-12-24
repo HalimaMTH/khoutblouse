@@ -4,7 +4,7 @@ Boutique de vêtements médicaux pour femmes et hommes. Le design initial, le lo
 
 ## 1. Ouvrir la boutique
 
-- Ouvrir `index.html` depuis le dossier (ou le fichier autonome `khoutblouse-preview.html`) pour consulter l'apparence. Le fichier autonome ne peut pas envoyer de commande. L'accès admin de l'aperçu hors ligne est uniquement local : `admin` / `Khout2026!`. Ces identifiants ne donnent aucun accès à la boutique publiée.
+- Ouvrir `index.html` depuis le dossier (ou le fichier autonome `khoutblouse-preview.html`) pour consulter l'apparence. Le fichier autonome ne peut pas envoyer de commande. En ouvrant un fichier directement dans le navigateur, le bouton « Ouvrir la démo » donne accès à l’administration locale. La boutique publiée utilise les identifiants configurés dans Netlify.
 - Pour publier et partager les articles et commandes entre appareils, utiliser **le dossier complet** extrait du ZIP, pas le fichier autonome. Une publication statique seule ne suffit pas.
 - Pour développer en local : Node.js 22+, `npm install`, puis `npx netlify dev` avec un projet Netlify configuré. `npm test` vérifie le serveur avec un stockage et un transport substitués (aucun WhatsApp réel). `npm run build` crée le dossier `dist`.
 
